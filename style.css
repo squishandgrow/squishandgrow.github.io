@@ -1,0 +1,29 @@
+@font-face{font-family:Modak;src:url(fonts/modak.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Baloo 2";src:url(fonts/baloo.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--ink:#3a1a4a;--soft:#6b4a72;--paper:#fff6ea;--night:#1d1757;--gold:#ffc83d;--link:#4a3fc0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:700 18px/1.5 "Baloo 2",system-ui,sans-serif;overflow-x:clip;color-scheme:light}
+h1,h2{font-family:Modak,"Baloo 2",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:4px solid var(--gold);outline-offset:3px;border-radius:12px}
+.wide{width:min(1160px,100% - 36px);margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center}
+nav a{color:#fff;text-decoration:none;padding:10px 0;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+footer{background:var(--night);color:#d9d3ff;padding:30px 0 40px}
+footer .wide{display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;align-items:center}
+footer p{margin:0}
+footer a{color:#fff}
+/* the pages with text to read */
+.paper{background:linear-gradient(#6a63d6,#b07fd8 210px,var(--paper) 210px)}
+.paper header{padding:16px 0 26px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between}
+.paper header img{width:150px;height:auto;display:block}
+.paper main{background:#fff;border-radius:28px;padding:clamp(22px,5vw,52px);max-width:800px;margin:0 auto 60px;box-shadow:0 10px 0 #e9d8c4;font:400 17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.paper h1{font-size:clamp(34px,6vw,48px)}
+.paper h2{font:700 24px/1.25 "Baloo 2",system-ui,sans-serif;margin:34px 0 4px}
+.paper p,.paper li{max-width:66ch}
+.paper main p{margin:8px 0 12px}
+.paper .small{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}

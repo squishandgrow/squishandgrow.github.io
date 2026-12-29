@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Squish & Grow</title>
+<meta name="claude:search" content="The website of Squish & Grow, a mobile game with eight cosy small games for one thumb: drop, merge, stack, swap and melt cats, fruits, sweets and slime. Shows a short film of the game, all eight games, the levels, and links to help and the privacy policy. Sunset colours and puffy lettering.">
+<meta name="description" content="Eight cosy little games for one thumb. Drop two of a kind and watch them squish into something bigger. Coming soon for iPhone and iPad.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6a63d6">
+<meta property="og:title" content="Squish & Grow">
+<meta property="og:description" content="Eight cosy little games for one thumb.">
+<meta property="og:image" content="https://squishandgrow.github.io/img/share.jpg">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/touch.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<style>
+.hero{background:linear-gradient(#6a63d6,#b07fd8 46%,#f093b8 78%,#ffc89a);color:#fff;position:relative;overflow:hidden}
+.hero nav{justify-content:flex-end;padding:10px 0}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:20px 60px;align-items:center;padding:4px 0 150px}
+.top h1 img{width:min(520px,100%);height:auto;display:block;filter:drop-shadow(0 10px 10px #2a1a5255)}
+.top .say{font-size:clamp(23px,2.7vw,31px);line-height:1.25;margin:22px 0 8px;max-width:22ch;text-shadow:0 2px 0 #7a3a7a66}
+.top .more{margin:0 0 22px;max-width:42ch;font-size:19px;text-shadow:0 1px 0 #7a3a7a66}
+.soon{display:inline-block;background:var(--gold);color:#5a2a06;border-radius:99px;padding:11px 24px 9px;font-size:20px;box-shadow:0 5px 0 #c97a10}
+.phone{justify-self:center;position:relative;width:min(310px,78vw);border:9px solid #2a1650;border-radius:46px;overflow:hidden;background:#2a1650;box-shadow:0 22px 44px #3a1a4a66}
+.phone video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.phone button{position:absolute;right:12px;bottom:12px;min-height:44px;padding:4px 16px 2px;border:0;border-radius:99px;background:#1d1757d9;color:#fff;font:700 16px/1 "Baloo 2",sans-serif;cursor:pointer}
+.pile{position:absolute;left:0;right:0;bottom:-12px;height:170px;pointer-events:none}
+.pile img{position:absolute;bottom:0;width:calc(var(--w)*1.12);left:var(--x);height:auto;filter:drop-shadow(0 6px 6px #4a1a4a40);animation:breathe 3.6s ease-in-out var(--d,0s) infinite;transform-origin:50% 100%}
+@keyframes breathe{50%{transform:scale(1.03,.96)}}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding-bottom:120px}.top .say,.top .more{margin-left:auto;margin-right:auto}.hero nav{justify-content:center}.pile .far{display:none}}
+</style>
+<header class="hero">
+  <div class="wide">
+    <nav aria-label="Pages"><a href="#games">Games</a><a href="#levels">Levels</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a></nav>
+    <div class="top">
+      <div>
+        <h1><img src="img/logo.webp" width="1000" height="489" alt="Squish & Grow"></h1>
+        <p class="say">Eight cosy little games for one thumb.</p>
+        <p class="more">Two of a kind touch, squish together and grow into something bigger. That is all you need to know to start.</p>
+        <span class="soon">Coming soon for iPhone and iPad</span>
+      </div>
+      <div class="phone"><video id="film" src="img/film.mp4" poster="img/film.jpg" width="648" height="1152" autoplay muted loop playsinline aria-label="A short film of the game: a chain of cats in a box, a leaning boat, gems, slime and a tower"></video><button id="sound" type="button" aria-pressed="false">Sound on</button></div>
+    </div>
+  </div>
+  <div class="pile" aria-hidden="true">
+    <img src="img/p0.webp" alt="" style="--w:132px;--x:-26px"><img src="img/p4.webp" alt="" style="--w:62px;--x:100px;--d:.5s"><img src="img/p2.webp" alt="" style="--w:84px;--x:158px;--d:1.1s"><img class="far" src="img/p7.webp" alt="" style="--w:46px;--x:246px;--d:.3s"><img class="far" src="img/p6.webp" alt="" style="--w:70px;--x:34%;--d:.8s"><img class="far" src="img/p11.webp" alt="" style="--w:50px;--x:42%;--d:1.4s"><img class="far" src="img/p8.webp" alt="" style="--w:64px;--x:55%;--d:.2s"><img class="far" src="img/p5.webp" alt="" style="--w:66px;--x:66%;--d:.9s"><img class="far" src="img/p3.webp" alt="" style="--w:78px;--x:76%;--d:.4s"><img src="img/p10.webp" alt="" style="--w:58px;--x:calc(100% - 178px);--d:1.2s"><img src="img/p1.webp" alt="" style="--w:140px;--x:calc(100% - 122px);--d:.6s">
+  </div>
+</header>
+
+<style>
+#games{padding:64px 0 76px}
+#games h2{color:#e8503f}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:28px 0 0;padding:0;list-style:none}
+.grid li{background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 8px 0 #ead9c3}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:64/55;object-fit:cover}
+.grid div{background:var(--c);color:#fff;padding:12px 18px 14px;min-height:104px}
+.grid b{display:block;font:400 28px/1.1 Modak,"Baloo 2",sans-serif;text-shadow:0 2px 0 #0003}
+.grid span{display:block;line-height:1.3;font-size:17px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media(max-width:420px){.grid div{padding:10px 13px 12px;min-height:118px}.grid b{font-size:24px}.grid span{font-size:15px}}
+</style>
+<section id="games"><div class="wide">
+  <h2>Pick your game</h2>
+  <ul class="grid">
+    <li><img src="img/box.webp" alt="Fruits in a cardboard box, two of them just merged" width="640" height="550"><div style="--c:#24806c"><b>Pile Up</b><span>Drop them in, from tiny to huge. Don’t overfill the box.</span></div></li>
+    <li><img src="img/boat.webp" alt="Cats in a golden boat that leans to one side at sunset" width="640" height="550"><div style="--c:#c2561a"><b>Wobble</b><span>The same, but in a boat that tips.</span></div></li>
+    <li><img src="img/link.webp" alt="Rows of fruits with a chain going off" width="640" height="550"><div style="--c:#0f7ba8"><b>Link</b><span>Swap two, get three in a row, set off chains.</span></div></li>
+    <li><img src="img/slime.webp" alt="Soft shiny slime blocks in a green dripping frame" width="640" height="550"><div style="--c:#3f7f22"><b>Melt</b><span>Slime blocks that flow together and burst.</span></div></li>
+    <li><img src="img/planet.webp" alt="Little planets gathered around a ball of yarn in space" width="640" height="550"><div style="--c:#4458c9"><b>Orbit</b><span>Pile them up around a little planet.</span></div></li>
+    <li><img src="img/stack.webp" alt="A tall tower of colourful soft slices in a pink sky" width="640" height="550"><div style="--c:#c13a78"><b>Stack</b><span>One tap, one slice, all the way up to space.</span></div></li>
+    <li><img src="img/slide.webp" alt="Sea animals on a tray of ice" width="640" height="550"><div style="--c:#c93b3b"><b>Slide</b><span>Push everything at once and join the pairs.</span></div></li>
+    <li><img src="img/fit.webp" alt="Soft shapes laid on a board in the woods" width="640" height="550"><div style="--c:#8a3cb8"><b>Fit</b><span>Lay soft shapes and melt whole lines.</span></div></li>
+  </ul>
+</div></section>
+
+<style>
+#levels{background:var(--night);color:#fff;padding:70px 0}
+#levels .wide{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:30px 64px;align-items:center}
+#levels img{width:min(420px,100%);height:auto;border-radius:34px;justify-self:center;box-shadow:0 0 0 8px #3a3190}
+#levels p{font-size:20px;max-width:44ch;color:#e6e1ff}
+.count{display:flex;flex-wrap:wrap;gap:12px 40px;margin:24px 0 0;padding:0;list-style:none}
+.count b{display:block;font:400 58px/1 Modak,"Baloo 2",sans-serif;color:var(--gold)}
+@media(max-width:760px){#levels .wide{grid-template-columns:minmax(0,1fr)}#levels img{order:2}}
+.fair{background:#ffd9c2;padding:60px 0 66px}
+.fair .wide{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px 60px}
+.fair ul{margin:0;padding:0;list-style:none;font-size:20px}
+.fair li{padding:14px 0;border-bottom:3px dotted #d99a78}
+.fair li:last-child{border:0}
+@media(max-width:760px){.fair .wide{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="levels"><div class="wide">
+  <img src="img/levels.webp" alt="The level map in space with the levels 46, 47 and 48" width="780" height="1000">
+  <div><h2>Follow the path</h2>
+  <p>Walk from the summer meadow through autumn, winter and candy land to midnight. On the way there is wind, ice, moons and parcels, and every star brings you closer to a new look for your pieces.</p>
+  <ul class="count"><li><b>120</b>levels</li><li><b>5</b>worlds</li><li><b>88</b>little friends to collect</li></ul></div>
+</div></section>
+<section class="fair"><div class="wide">
+  <h2>Free to play</h2>
+  <ul>
+    <li>The game is free. It shows ads between some rounds, never while you play.</li>
+    <li>Don’t like ads? Buy “No more ads” once and they are gone for ever.</li>
+    <li>The first levels and all endless games never use energy.</li>
+    <li>It works without internet, and you need no account.</li>
+  </ul>
+</div></section>
+<footer><div class="wide"><p>© 2026 Fábio Cordeiro, Switzerland<br><a href="mailto:squishandgrow.game@gmail.com">squishandgrow.game@gmail.com</a></p><nav aria-label="More"><a href="support.html">Help</a><a href="privacy.html">Privacy policy</a></nav></div></footer>
+<script>{const v=document.getElementById('film'),b=document.getElementById('sound');b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Sound on':'Sound off';b.setAttribute('aria-pressed',!v.muted);v.play().catch(()=>{})});if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.pause();v.removeAttribute('autoplay');v.controls=true}}</script>
+</body>
+</html>
