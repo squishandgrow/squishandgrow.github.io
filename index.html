@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Squish & Grow</title>
-<meta name="claude:search" content="The website of Squish & Grow, a mobile game with eight cosy small games for one thumb: drop, merge, stack, swap and melt cats, fruits, sweets and slime. Shows a short film of the game, all eight games, the levels, and links to help and the privacy policy. Sunset colours and puffy lettering.">
+<meta name="claude:search" content="The website of Squish & Grow, a mobile game with eight cosy small games for one thumb: drop, slide, swap, sling and melt cats, fruits, sweets and slime. Shows pictures of the game, all eight games, the levels, and links to help and the privacy policy. Sunset colours and puffy lettering.">
 <meta name="description" content="Eight cosy little games for one thumb. Drop two of a kind and watch them squish into something bigger. Coming soon for iPhone and iPad.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#6a63d6">
@@ -23,8 +23,8 @@
 .top .say{font-size:clamp(23px,2.7vw,31px);line-height:1.25;margin:22px 0 8px;max-width:22ch;text-shadow:0 2px 0 #7a3a7a66}
 .top .more{margin:0 0 22px;max-width:42ch;font-size:19px;text-shadow:0 1px 0 #7a3a7a66}
 .soon{display:inline-block;background:var(--gold);color:#5a2a06;border-radius:99px;padding:11px 24px 9px;font-size:20px;box-shadow:0 5px 0 #c97a10}
-.phone{justify-self:center;position:relative;width:min(310px,78vw);border:9px solid #2a1650;border-radius:46px;overflow:hidden;background:#2a1650;box-shadow:0 22px 44px #3a1a4a66}
-.phone video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.phone{justify-self:center;position:relative;width:min(286px,72vw);border:9px solid #2a1650;border-radius:46px;overflow:hidden;background:#2a1650;box-shadow:0 22px 44px #3a1a4a66}
+.phone img{display:block;width:100%;height:auto;aspect-ratio:603/1311;object-fit:cover}.phone img+img{position:absolute;inset:0}.phone img{opacity:0;transition:opacity .7s}.phone img.on{opacity:1}
 .phone button{position:absolute;right:12px;bottom:12px;min-height:44px;padding:4px 16px 2px;border:0;border-radius:99px;background:#1d1757d9;color:#fff;font:700 16px/1 "Baloo 2",sans-serif;cursor:pointer}
 .pile{position:absolute;left:0;right:0;bottom:-12px;height:170px;pointer-events:none}
 .pile img{position:absolute;bottom:0;width:calc(var(--w)*1.12);left:var(--x);height:auto;filter:drop-shadow(0 6px 6px #4a1a4a40);animation:breathe 3.6s ease-in-out var(--d,0s) infinite;transform-origin:50% 100%}
@@ -41,7 +41,7 @@
         <p class="more">Two of a kind touch, squish together and grow into something bigger. That is all you need to know to start.</p>
         <span class="soon">Coming soon for iPhone and iPad</span>
       </div>
-      <div class="phone"><video id="film" src="img/film.mp4" poster="img/film.jpg" width="648" height="1152" autoplay muted loop playsinline aria-label="A short film of the game: a chain of cats in a box, a leaning boat, gems, slime and a tower"></video><button id="sound" type="button" aria-pressed="false">Sound on</button></div>
+      <div class="phone" id="show"><img src="img/show1.webp" width="603" height="1311" alt="Fruits in a red velvet box" class=on><img src="img/show2.webp" width="603" height="1311" alt="Cats in a golden boat that leans"><img src="img/show3.webp" width="603" height="1311" alt="A heart-shaped board full of fruits" loading=lazy><img src="img/show4.webp" width="603" height="1311" alt="Cats in five chocolate lanes" loading=lazy><img src="img/show5.webp" width="603" height="1311" alt="Little planets held together by gravity" loading=lazy><img src="img/show6.webp" width="603" height="1311" alt="Sea animals on a tray of ice" loading=lazy><img src="img/show7.webp" width="603" height="1311" alt="Soft shiny slime blocks in a glass" loading=lazy><button id="stop" type="button" aria-pressed="false">Pause</button></div>
     </div>
   </div>
   <div class="pile" aria-hidden="true">
@@ -64,12 +64,12 @@
 <section id="games"><div class="wide">
   <h2>Pick your game</h2>
   <ul class="grid">
-    <li><img src="img/box.webp" alt="Fruits in a cardboard box, two of them just merged" width="640" height="550"><div style="--c:#24806c"><b>Pile Up</b><span>Drop them in, from tiny to huge. Don’t overfill the box.</span></div></li>
+    <li><img src="img/box.webp" alt="Fruits in a red velvet box, two of them just merged" width="640" height="550"><div style="--c:#24806c"><b>Pile Up</b><span>Drop them in, from tiny to huge. Don’t overfill the box.</span></div></li>
     <li><img src="img/boat.webp" alt="Cats in a golden boat that leans to one side at sunset" width="640" height="550"><div style="--c:#c2561a"><b>Wobble</b><span>The same, but in a boat that tips.</span></div></li>
-    <li><img src="img/link.webp" alt="Rows of fruits with a chain going off" width="640" height="550"><div style="--c:#0f7ba8"><b>Link</b><span>Swap two, get three in a row, set off chains.</span></div></li>
+    <li><img src="img/link.webp" alt="A heart-shaped board full of fruits" width="640" height="550"><div style="--c:#0f7ba8"><b>Link</b><span>Swap two, get three in a row, do the jobs.</span></div></li>
     <li><img src="img/slime.webp" alt="Soft shiny slime blocks in a green dripping frame" width="640" height="550"><div style="--c:#3f7f22"><b>Melt</b><span>Slime blocks that flow together and burst.</span></div></li>
-    <li><img src="img/planet.webp" alt="Little planets gathered around a ball of yarn in space" width="640" height="550"><div style="--c:#4458c9"><b>Orbit</b><span>Pile them up around a little planet.</span></div></li>
-    <li><img src="img/stack.webp" alt="A tall tower of colourful soft slices in a pink sky" width="640" height="550"><div style="--c:#c13a78"><b>Stack</b><span>One tap, one slice, all the way up to space.</span></div></li>
+    <li><img src="img/planet.webp" alt="Little planets gathered around a ball of yarn, inside a dashed ring" width="640" height="550"><div style="--c:#4458c9"><b>Orbit</b><span>Pull back the sling and let gravity bend the way.</span></div></li>
+    <li><img src="img/plop.webp" alt="Cats in five chocolate lanes with pink icing" width="640" height="550"><div style="--c:#c13a78"><b>Plop</b><span>Five lanes. One good drop sets off a whole chain.</span></div></li>
     <li><img src="img/slide.webp" alt="Sea animals on a tray of ice" width="640" height="550"><div style="--c:#c93b3b"><b>Slide</b><span>Push everything at once and join the pairs.</span></div></li>
     <li><img src="img/fit.webp" alt="Soft shapes laid on a board in the woods" width="640" height="550"><div style="--c:#8a3cb8"><b>Fit</b><span>Lay soft shapes and melt whole lines.</span></div></li>
   </ul>
@@ -106,6 +106,6 @@
   </ul>
 </div></section>
 <footer><div class="wide"><p>© 2026 Fabio Cordeiro Rochinha, Switzerland<br><a href="mailto:squishandgrow.game@gmail.com">squishandgrow.game@gmail.com</a></p><nav aria-label="More"><a href="support.html">Help</a><a href="privacy.html">Privacy policy</a></nav></div></footer>
-<script>{const v=document.getElementById('film'),b=document.getElementById('sound');b.addEventListener('click',()=>{v.muted=!v.muted;b.textContent=v.muted?'Sound on':'Sound off';b.setAttribute('aria-pressed',!v.muted);v.play().catch(()=>{})});if(matchMedia('(prefers-reduced-motion:reduce)').matches){v.pause();v.removeAttribute('autoplay');v.controls=true}}</script>
+<script>{const L=[...document.querySelectorAll('#show img')],b=document.getElementById('stop');let i=0,run=!matchMedia('(prefers-reduced-motion:reduce)').matches;const say=()=>{b.textContent=run?'Pause':'Play';b.setAttribute('aria-pressed',!run)};say();b.addEventListener('click',()=>{run=!run;say()});setInterval(()=>{if(!run||document.hidden)return;L[i].classList.remove('on');i=(i+1)%L.length;L[i].classList.add('on')},3000)}</script>
 </body>
 </html>
