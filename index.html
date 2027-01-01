@@ -41,7 +41,7 @@
         <p class="more">Two of a kind touch, squish together and grow into something bigger. That is all you need to know to start.</p>
         <span class="soon">Coming soon for iPhone and iPad</span>
       </div>
-      <div class="phone" id="show"><img src="img/show1.webp" width="603" height="1311" alt="Fruits in a red velvet box" class=on><img src="img/show2.webp" width="603" height="1311" alt="Cats in a golden boat that leans"><img src="img/show3.webp" width="603" height="1311" alt="A heart-shaped board full of fruits" loading=lazy><img src="img/show4.webp" width="603" height="1311" alt="Cats in five chocolate lanes" loading=lazy><img src="img/show5.webp" width="603" height="1311" alt="Little planets held together by gravity" loading=lazy><img src="img/show6.webp" width="603" height="1311" alt="Sea animals on a tray of ice" loading=lazy><img src="img/show7.webp" width="603" height="1311" alt="Soft shiny slime blocks in a glass" loading=lazy><button id="stop" type="button" aria-pressed="false">Pause</button></div>
+      <div class="phone" id="show"><img src="img/show1.webp" width="603" height="1311" alt="Fruits in a red velvet box" class=on><img src="img/show2.webp" width="603" height="1311" alt="Cats float down under umbrellas into a golden boat"><img src="img/show3.webp" width="603" height="1311" alt="A heart-shaped board full of fruits" loading=lazy><img src="img/show4.webp" width="603" height="1311" alt="Cats in five chocolate lanes" loading=lazy><img src="img/show5.webp" width="603" height="1311" alt="Little planets held together by gravity" loading=lazy><img src="img/show6.webp" width="603" height="1311" alt="Sea animals on a tray of ice" loading=lazy><img src="img/show7.webp" width="603" height="1311" alt="Shiny slime in many colours flows in a tall jar" loading=lazy><button id="stop" type="button" aria-pressed="false">Pause</button></div>
     </div>
   </div>
   <div class="pile" aria-hidden="true">
@@ -65,9 +65,9 @@
   <h2>Pick your game</h2>
   <ul class="grid">
     <li><img src="img/box.webp" alt="Fruits in a red velvet box, two of them just merged" width="640" height="550"><div style="--c:#24806c"><b>Pile Up</b><span>Drop them in, from tiny to huge. Don’t overfill the box.</span></div></li>
-    <li><img src="img/boat.webp" alt="Cats in a golden boat that leans to one side at sunset" width="640" height="550"><div style="--c:#c2561a"><b>Wobble</b><span>The same, but in a boat that tips.</span></div></li>
+    <li><img src="img/boat.webp" alt="Cats float down under umbrellas into a golden boat at sunset" width="640" height="550"><div style="--c:#c2561a"><b>Wobble</b><span>Steer the boat, catch them all, keep it level.</span></div></li>
     <li><img src="img/link.webp" alt="A heart-shaped board full of fruits" width="640" height="550"><div style="--c:#0f7ba8"><b>Link</b><span>Swap two, get three in a row, do the jobs.</span></div></li>
-    <li><img src="img/slime.webp" alt="Soft shiny slime blocks in a green dripping frame" width="640" height="550"><div style="--c:#3f7f22"><b>Melt</b><span>Slime blocks that flow together and burst.</span></div></li>
+    <li><img src="img/slime.webp" alt="Shiny slime in many colours flows in a tall jar" width="640" height="550"><div style="--c:#3f7f22"><b>Melt</b><span>Slime that flows. Wall to wall, and it bursts.</span></div></li>
     <li><img src="img/planet.webp" alt="Little planets gathered around a ball of yarn, inside a dashed ring" width="640" height="550"><div style="--c:#4458c9"><b>Orbit</b><span>Pull back the sling and let gravity bend the way.</span></div></li>
     <li><img src="img/plop.webp" alt="Cats in five chocolate lanes with pink icing" width="640" height="550"><div style="--c:#c13a78"><b>Plop</b><span>Five lanes. One good drop sets off a whole chain.</span></div></li>
     <li><img src="img/slide.webp" alt="Sea animals on a tray of ice" width="640" height="550"><div style="--c:#c93b3b"><b>Slide</b><span>Push everything at once and join the pairs.</span></div></li>
@@ -105,7 +105,7 @@
     <li>It works without internet, and you need no account.</li>
   </ul>
 </div></section>
-<footer><div class="wide"><p>© 2026 Fabio Cordeiro Rochinha, Switzerland<br><a href="mailto:squishandgrow.game@gmail.com">squishandgrow.game@gmail.com</a></p><nav aria-label="More"><a href="support.html">Help</a><a href="privacy.html">Privacy policy</a></nav></div></footer>
+<footer><div class="wide"><p>© 2027 Fabio Cordeiro Rochinha, Switzerland<br><a href="mailto:squishandgrow.game@gmail.com">squishandgrow.game@gmail.com</a></p><nav aria-label="More"><a href="support.html">Help</a><a href="privacy.html">Privacy policy</a></nav></div></footer>
 <script>{const L=[...document.querySelectorAll('#show img')],b=document.getElementById('stop');let i=0,run=!matchMedia('(prefers-reduced-motion:reduce)').matches;const say=()=>{b.textContent=run?'Pause':'Play';b.setAttribute('aria-pressed',!run)};say();b.addEventListener('click',()=>{run=!run;say()});setInterval(()=>{if(!run||document.hidden)return;L[i].classList.remove('on');i=(i+1)%L.length;L[i].classList.add('on')},3000)}</script>
 </body>
 </html>
